@@ -1,5 +1,7 @@
 # Projeto angical
 
+O Projeto é da disciplina de Análise e Projeto de Sistemas.
+
 
 # Equipe
 
