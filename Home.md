@@ -1,3 +1,8 @@
+# Projeto angical
+
+
+# Equipe
+
 | Nome | E-mail| Github |
 | :---         |     :---:      |          ---: |
 | wallison guilherme gomes leal | caang.2022119isinf50@aluno.ifpi.edu.br  | @wallison2006   |
