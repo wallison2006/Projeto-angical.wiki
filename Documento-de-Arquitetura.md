@@ -1,29 +1,26 @@
 # 1. Introdução
 
 ## 1.1 Finalidade
- Este documento possui como finalidade de resolver questões relacionadas as chaves,desenvolvido dos métodos para controlar as chaves   
+Este documento possui como finalidade a elucidação de questões relacionadas ao controle do fluxo de chaves dos laboratórios do IFPI Campus Angical.   
 
 ## 1.2 Escope 
-   Este usuario documentaria assuntos relacionados a caso de uso e de lógica do protejo
-
-# 2. Visto do caso de uso
-
-##  2.1 Atores de casos de uso 
+  Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
+# 2. Visão dos Casos de Uso 
 |Ator | Descriçao |
 | :---         |     :---:      |  
-|Adm(Diretor) | O adm ira manter os dados do corpo docente,dos alunos e poderá consultar os dados dos alunos     | 
-| Aluno   |O aluno ira registra sua  entrada e saída e apodera visualizar seus dados       | 
-| Responsável| O responsável pode consultar os dados do aluno e será notificado da sua entrada e saída | 
-| Professor | O professor pode consultar dados do alunos e gerar notificação |
-| Secretario | O  secretario pode e registar nota e consultar dados do aluno |   
+|Segurança| O segurança irá ter controle da entrada e saída das chaves.    | 
+| Aluno   |O aluno irá ter facilidade para ter acesso as chaves.      | 
+| Responsável| O monitor irá ter a segurança em que a chaves não serão perdidas.| 
+|Zelador| O zelador irá poder limpar o ambiente sem atrasos |
+
+##  2.1 atores de casos de uso 
 
 ## 2.2 Descrições de Casos de Uso 
- |Caso de Uso | Descrição  | 
+ |Ator|Descrição  | 
 | :---         |     :---:      |          
-| UCO2- Manter aluno| Criar,Alterar ou Deletar um aluno      | 
-| UCO2-Registrar advertência  | Registar uma nova advertência para um aluno      |
-| UCO3-Registrar suspençao   | Registar uma nova advertência ao aluno   |
-| UCO4-Registrar notificaçao | Registar notificação para aluno |
+|UC01 - Controle das chaves| Acessar quem pegou.      | 
+| UC02 - Limpeza dos laboratórios  | Não ter atraso para limpar.     |
+|UC03 - Devolução   |Entrega das chaves com segurança.  |
 
 
 # 3. Visao lógica
@@ -31,15 +28,33 @@
 
 EDITAR AINDA 
 ## 3.2 Colaboração entre classes  
- O objectivo deste tópico e apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+ • O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
 ## 3.2.1 Cartao  CRC 
  classe posse  
-   | editAR | Description |
+   |Responsabilidade|Colaboração|
 | --- | --- |
-| `git status` | List all *new or modified* files |
-| `git diff` | Show file differences that **haven't been** staged |
- 
+| cadastrar |  colaboradora:usuario,chave e autorização. coloboração:consultar usúario,consultar chave,chave disponivel,autorização da  chave.|
+| Em aberto | colaboradora:usúario,chave coloboração:retormar usúario,Retornar chave. |
+| Retirar | notificar(). |
+|Transferir| Colaboradora: usuário colaboração: consultar usuario,retirar,cadastrar.|
+| Pesquisar | Colaboradora: chave  Colaboração: consultar usuário, retornar usúario,retomar chave. 
 
+# 3.2.2 logica das responsabilidade 
+Classe: Posse
 
+**Responsabilidade**: cadastrar() - Cadastrar a posse de uma chave para um usuário.
 
+*  Criar um objeto usuário com os dados repassados.
+*  Criar um objeto chave com os dados
+repassados.
+*  Verificar se o usuário existe.
+*  Verificar se a chave existe.
+*  Verificar se a chave está disponível.
+*  Verificar se a autorização do usuário para a posse da chave.
+
+**Responsabilidade:** Em aberto() - Cadastrar a posse de uma chave para um usuário.
+
+*  Verificar as posses sem data de devolução.
+*  Criar uma listas de posse em aberto.
+*  Exibir os dados da chaves e usuários das lista de posses em aberto.
 
